@@ -6,7 +6,7 @@ import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParseException;
 import com.google.gson.JsonParser;
-import net.minecraft.command.permission.PermissionLevel;
+import net.minecraft.server.permissions.PermissionLevel;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;

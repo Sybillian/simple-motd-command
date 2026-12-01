@@ -5,7 +5,7 @@
   "name": "Simple MOTD Command",
   "description": "Set a Minecraft server's message of the day with a command.",
   "icon": "mod-icon.png",
-  "environment": "server",
+  "environment": "*",
 	"authors": [
 		"Sybillian"
 	],
@@ -19,8 +19,8 @@
   },
   "depends": {
     "fabricloader": ">=0.20.1",
-    "minecraft": "1.21.11",
-    "java": ">=21",
+    "minecraft": "26.3",
+    "java": ">=25",
     "fabric-api": "*"
   }
 }
